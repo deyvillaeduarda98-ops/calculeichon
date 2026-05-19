@@ -1,0 +1,14 @@
+C:\Users\10738.115\Desktop\du18\novodia\bin\Debug\net8.0\novodia.exe
+C:\Users\10738.115\Desktop\du18\novodia\bin\Debug\net8.0\novodia.deps.json
+C:\Users\10738.115\Desktop\du18\novodia\bin\Debug\net8.0\novodia.runtimeconfig.json
+C:\Users\10738.115\Desktop\du18\novodia\bin\Debug\net8.0\novodia.dll
+C:\Users\10738.115\Desktop\du18\novodia\bin\Debug\net8.0\novodia.pdb
+C:\Users\10738.115\Desktop\du18\novodia\obj\Debug\net8.0\novodia.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\10738.115\Desktop\du18\novodia\obj\Debug\net8.0\novodia.AssemblyInfoInputs.cache
+C:\Users\10738.115\Desktop\du18\novodia\obj\Debug\net8.0\novodia.AssemblyInfo.cs
+C:\Users\10738.115\Desktop\du18\novodia\obj\Debug\net8.0\novodia.csproj.CoreCompileInputs.cache
+C:\Users\10738.115\Desktop\du18\novodia\obj\Debug\net8.0\novodia.dll
+C:\Users\10738.115\Desktop\du18\novodia\obj\Debug\net8.0\refint\novodia.dll
+C:\Users\10738.115\Desktop\du18\novodia\obj\Debug\net8.0\novodia.pdb
+C:\Users\10738.115\Desktop\du18\novodia\obj\Debug\net8.0\novodia.genruntimeconfig.cache
+C:\Users\10738.115\Desktop\du18\novodia\obj\Debug\net8.0\ref\novodia.dll
